@@ -1,0 +1,14 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "hyperion-quant"
+version = "0.1.0"
+edition = "2021"
+authors = ["Aditya"]
+description = "Low-latency trading engine components in Rust (order book, matching, risk, backtester) for research; not connected to any exchange"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+overflow-checks = false

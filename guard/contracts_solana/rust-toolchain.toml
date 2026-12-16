@@ -1,0 +1,6 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+[toolchain]
+# Host toolchain for the LiteSVM tests (their dependencies need Rust >= 1.97).
+# The on-chain build uses cargo build-sbf's own platform-tools compiler.
+channel = "1.99.0"
+profile = "minimal"
